@@ -1,0 +1,19 @@
+{
+  "name": "space-for-men-tarde",
+  "version": "1.0.0",
+  "description": "Projeto Barbearia Space for Men ",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon app.js",
+    "start": "node app.js"
+  },
+  "author": "William Francisco de Assis",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.3",
+    "nodemon": "^3.1.11"
+  }
+}
